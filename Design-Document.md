@@ -34,9 +34,9 @@ Seeing as I have very little experience with game development, I do not have str
 
 Before doing anything, it is vital to define what exactly we seek to accomplish. Given that we are all students, some even with jobs, we will only be able to focus on this during our rather limited free time, so I would like to set the scope rather small. As such, I think we should focus on creating a minimum viable product (MVP), with these as our specific goals:
 
-    • The bare necessities of a shoot-em-up
-    • Copy system
-    • One stage of a randomly generated set of enemies
+* The bare necessities of a shoot-em-up
+* Copy system
+* One stage of a randomly generated set of enemies
 
 Although I envisioned _Pathogen (name subject to change)_ as a full length arcade game with six stages, that would require much more man-hours than what will be available to us, so I believe one randomly generated stage (similar in execution to _Pikmin 2_) manifests the concept's spirit whilst being easier to manage. Similarly, bullet hell games are intricate and require a lot more thought and fine-tuning to be fair and balanced; I think bullet density on par with _Gradius_ will be much easier to manage. The copy system is the defining mechanic of the game, so although it may be complex, it is still necessary to include; however, even a simple implementation will be sufficient.
 
